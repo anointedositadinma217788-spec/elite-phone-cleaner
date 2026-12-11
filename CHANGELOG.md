@@ -19,3 +19,7 @@ Future entries: UTC timestamp, version, major changes, tests and outstanding lim
 - Build #1 failed during setup-android v3 because sdkmanager attempted to install obsolete package tools.
 - Replaced the third-party SDK setup action with the preinstalled Ubuntu 24.04 SDK manager and explicit installation and checks for API 35, platform-tools and build-tools 35.0.0.
 - Retained unit tests, debug compilation, lint and APK artifact upload. New CI result pending; device testing outstanding.
+
+## 2026-12-11 12:40:59 UTC — Build #2 failure and repair
+- SDK root exists but sdkmanager is not on PATH. Reuse the preinstalled SDK when API 35 and build-tools 35.0.0 are present; otherwise locate sdkmanager by absolute path and install only missing requirements.
+- Compilation and tests still required.
