@@ -14,3 +14,8 @@
 - CI and physical Android 14 testing not yet verified. No production-ready APK claimed.
 
 Future entries: UTC timestamp, version, major changes, tests and outstanding limitations.
+
+## 2026-12-11 12:38:51 UTC — Build #1 failure and repair
+- Build #1 failed during setup-android v3 because sdkmanager attempted to install obsolete package tools.
+- Replaced the third-party SDK setup action with the preinstalled Ubuntu 24.04 SDK manager and explicit installation and checks for API 35, platform-tools and build-tools 35.0.0.
+- Retained unit tests, debug compilation, lint and APK artifact upload. New CI result pending; device testing outstanding.
